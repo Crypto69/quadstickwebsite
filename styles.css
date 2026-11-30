@@ -106,6 +106,7 @@ main:focus { outline: none; }
 .btn--mode { background: var(--mode); color: #fff; --fill: var(--ink); }
 .btn--small { min-height: var(--target); padding: 0 1.15rem; }
 .btn:hover { text-decoration: none; }
+.btn__icon { flex: none; width: 1.05em; height: 1.05em; margin-right: .6em; fill: currentColor; }
 
 /* ---------- header ---------- */
 .top {
@@ -188,6 +189,7 @@ main:focus { outline: none; }
 .hero__lede { font-size: var(--t-lede); line-height: 1.5; max-width: 27em; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 1.9rem 0 1.2rem; }
 .hero__fine { font-size: var(--t-sm); color: var(--ink-soft); }
+.hero__more { display: inline-flex; align-items: center; gap: .4em; min-height: var(--target); padding: 0 .4rem; font-weight: 700; font-size: var(--t-sm); color: var(--ink); text-decoration: underline; text-underline-offset: .25em; }
 
 .hero__device { grid-column: 7 / -1; margin: 0; position: relative; z-index: 1; }
 .device { position: relative; width: min(100%, calc((100svh - var(--hdr) - 150px) * 1.155)); margin-inline: auto; translate: 0 calc((1 - var(--p)) * 3vh); scale: calc(.94 + var(--p) * .08); }
@@ -475,10 +477,13 @@ main:focus { outline: none; }
 .get__head { grid-column: 1 / span 5; position: sticky; top: calc(var(--hdr) + 32px); }
 .get__logo { width: min(300px, 70%); margin-bottom: 32px; }
 .get__head .lede { margin: 1.4rem 0 2rem; }
+.get__cta { display: flex; flex-wrap: wrap; gap: 12px; }
 .where { grid-column: 7 / -1; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px var(--gap); }
 .where__item { border-top: 2px solid var(--ink); padding-top: 18px; }
 .where__item:nth-child(even) { margin-top: 64px; }
 .where__item p { margin-bottom: .6em; }
+.badge { display: inline-block; margin: 4px 0 14px; border-radius: 5px; }
+.badge img { display: block; width: 161px; height: 44px; }
 .soon { display: flex; gap: 10px; align-items: baseline; color: var(--ink-soft); font-size: var(--t-sm); }
 .soon::before { content: ''; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--mode); translate: 0 -1px; }
 .cmd { margin: 6px 0 0; background: var(--ink); color: #f4f4f1; border-radius: 10px; padding: 14px 16px; font-size: 16px; white-space: pre-wrap; overflow-wrap: anywhere; }

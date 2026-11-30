@@ -28,9 +28,16 @@ GitHub Pages project path (`https://crypto69.github.io/quadstickprofiles/`).
 |---|---|
 | The domain: canonical link, absolute `og:image` and `og:url` | `<!-- DOMAIN: … -->` comment in the `<head>` of `index.html` |
 | Mac App Store badge, once the listing is live | `<!-- STORE BADGE: Mac App Store … -->` in the "Get it" section |
-| Microsoft Store badge, once the listing is live | `<!-- STORE BADGE: Microsoft Store … -->` in the same section |
 
-Use the official badge artwork from Apple and Microsoft, saved into `assets/img/`.
+Use the official badge artwork from Apple, saved into `assets/img/`.
+
+## Where people download it
+
+- **Windows:** the Microsoft Store, `https://apps.microsoft.com/detail/9p7sjpx358h5`
+  (the hero and "Get it" buttons with the Windows logo, and the official badge,
+  `assets/img/badge-microsoft-store.svg`, in the Windows card).
+- **Mac:** the GitHub releases page, until the Mac App Store listing is live.
+- The header **Download** button scrolls to "Get it" so visitors pick their platform.
 
 ## Accessibility rules the page keeps
 
