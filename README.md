@@ -36,7 +36,12 @@ Use the official badge artwork from Apple, saved into `assets/img/`.
 - **Windows:** the Microsoft Store, `https://apps.microsoft.com/detail/9p7sjpx358h5`
   (the hero and "Get it" buttons with the Windows logo, and the official badge,
   `assets/img/badge-microsoft-store.svg`, in the Windows card).
-- **Mac:** the GitHub releases page, until the Mac App Store listing is live.
+- **Mac:** the disk image from the latest GitHub release,
+  `https://github.com/Crypto69/quadstickprofiles/releases/latest/download/QuadStickProfileStudio-macos-arm64.dmg`.
+  That address always gives the newest version: every release also carries the disk
+  image under that fixed name (the app repo's `release.yml`). The app then tells the
+  user about new versions itself. Switch to the Mac App Store badge once that
+  listing is live.
 - The header **Download** button scrolls to "Get it" so visitors pick their platform.
 
 ## Accessibility rules the page keeps
